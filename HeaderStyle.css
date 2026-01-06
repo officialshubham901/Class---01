@@ -1,0 +1,97 @@
+/* These is the Body Seaction Style  */
+#container {
+    margin: 0;
+    height: 18vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* These is the Header seaction Style  */
+header {
+    background-color: lightblue;
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* These is the Header Image Style  */
+#class1 img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* These is the Header seaction Style   */
+#class2 h1 {
+    margin: 0;
+    font-size: 26px;
+    color: red;
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#class2 h6 {
+    margin: 0;
+    font-size: 16px;
+    color: blue;
+    text-decoration: underline;
+}
+
+#class2 p {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* These is the Nevigation Bar seaction Style  */
+#container2 {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: blue;
+    gap: 25px;
+    display: flex;
+    align-items: center;
+    height: 6vh;
+    font-weight: 600;
+}
+
+#class3 {
+    display: flex;
+    gap: 25px;
+}
+
+#class4 {
+    align-items: center;
+    text-align: center;
+    color: brown;
+    font-size: x-small;
+}
+
+.c1 {
+    font-weight: 900;
+    color: skyblue;
+}
+
+footer {
+    text-align: center;
+    background-color: yellow;
+    justify-content: center;
+    margin: 0;
+    height: 12vh;
+    font-size: larger;
+    font-weight: 700;
+}
+
+footer, p {
+    margin: 0;
+}
